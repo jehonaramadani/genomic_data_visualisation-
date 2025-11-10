@@ -1,0 +1,11 @@
+gene_name,chromosome,expression_level,gc_content
+BRCA1,17,45.3,41.2
+BRCA2,13,38.1,40.7
+TP53,17,60.2,46.5
+EGFR,7,22.9,42.1
+MTOR,1,30.0,39.8
+MYC,8,50.7,44.9
+PTEN,10,33.5,43.2
+KRAS,12,48.1,45.5
+PIK3CA,3,29.9,40.3
+RB1,13,38.7,41.9
